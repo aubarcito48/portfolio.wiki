@@ -73,22 +73,3 @@ El **Sprint 1** tendrá como objetivo construir y publicar la presentación est�
 
 Los enlaces de descarga se incorporarán cuando los documentos estén disponibles.
 
-## Proyecto destacado
-
-### PintaEbook
-
-Proyecto desarrollado en equipo que integra funcionalidades de frontend y backend para una plataforma de libros y ebooks.
-
-- [[Ver demo](https://pinta-ebook-eta.vercel.app/)](https://pinta-ebook-eta.vercel.app/)
-- [[Repositorio frontend](https://github.com/ISPC-ProCoders-2026/PintaEbook)](https://github.com/ISPC-ProCoders-2026/PintaEbook)
-- [[Repositorio backend](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)
-
-PintaEbook también se utiliza como referencia para organizar la documentación y la planificación de este portfolio.
-
-## Enlaces
-
-- [[Repositorio de este proyecto](https://github.com/aubarcito48/cv-proyecto)](https://github.com/aubarcito48/cv-proyecto)
-- [[Perfil de GitHub](https://github.com/aubarcito48)](https://github.com/aubarcito48)
-- [[Perfil de LinkedIn](https://www.linkedin.com/in/aubar48/)](https://www.linkedin.com/in/aubar48/)
-
-**Sitio en Vercel:** pendiente de publicación.
