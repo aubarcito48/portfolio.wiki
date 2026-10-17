@@ -71,3 +71,31 @@ El **Sprint 1** tendrá como objetivo construir y publicar la presentación est�
 | Documento del proyecto | Descripción, objetivos, alcance, requisitos, arquitectura, riesgos y calidad. | [docx](https://docs.google.com/document/d/1JJiX3HLckmaEYZtczPisYKnDem_woEfsuInuUsUFfzU/edit?usp=sharing) |
 | Planilla de gestión | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | [excel ](https://docs.google.com/spreadsheets/d/1BLUBoGuziU7Et-qrjPChRZHmfV4v-CFIxkZ1a11CV9s/edit?usp=sharing)|
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2><span>Seguimiento de tareas y calidad</span></h2><p><span>Las tareas y las actividades de calidad del portfolio se gestionan mediante GitHub Issues. Cada issue permite consultar su descripción, criterios de aceptación, avances y evidencias de validación.</span></p>
+Categoría | Acceso directo
+-- | --
+Todas las issues | Consultar issues del proyecto
+Tareas pendientes | Consultar issues abiertas
+Accesibilidad | Consultar issues de accesibilidad
+QA y pruebas | Consultar issues de QA y testing
+Automatización | Consultar issues de automatización y Playwright
+Tareas finalizadas | Consultar issues cerradas
+
+<p><span>Las actividades de calidad abarcan accesibilidad, pruebas manuales, funcionales y de regresión, además de pruebas automatizadas con Playwright. Su planificación y sus resultados se documentan en las issues correspondientes.</span></p></body></html><!--EndFragment-->
+</body>
+</html>## Seguimiento de tareas y calidad
+
+Las tareas y las actividades de calidad del portfolio se gestionan mediante GitHub Issues. Cada issue permite consultar su descripción, criterios de aceptación, avances y evidencias de validación.
+
+| Categoría | Acceso directo |
+|---|---|
+| Todas las issues | [[Consultar issues del proyecto](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue) |
+| Tareas pendientes | [[Consultar issues abiertas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen) |
+| Accesibilidad | [[Consultar issues de accesibilidad](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28accesibilidad%20OR%20accessibility%20OR%20a11y%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28accesibilidad%20OR%20accessibility%20OR%20a11y%29) |
+| QA y pruebas | [[Consultar issues de QA y testing](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29) |
+| Automatización | [[Consultar issues de automatización y Playwright](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29) |
+| Tareas finalizadas | [[Consultar issues cerradas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed) |
+
+Las actividades de calidad abarcan accesibilidad, pruebas manuales, funcionales y de regresión, además de pruebas automatizadas con Playwright. Su planificación y sus resultados se documentan en las issues correspondientes.
