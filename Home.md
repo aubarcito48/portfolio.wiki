@@ -85,17 +85,18 @@ Tareas finalizadas | Consultar issues cerradas
 
 <p><span>Las actividades de calidad abarcan accesibilidad, pruebas manuales, funcionales y de regresión, además de pruebas automatizadas con Playwright. Su planificación y sus resultados se documentan en las issues correspondientes.</span></p></body></html><!--EndFragment-->
 </body>
+
 </html>## Seguimiento de tareas y calidad
 
 Las tareas y las actividades de calidad del portfolio se gestionan mediante GitHub Issues. Cada issue permite consultar su descripción, criterios de aceptación, avances y evidencias de validación.
 
 | Categoría | Acceso directo |
 |---|---|
-| Todas las issues | [[Consultar issues del proyecto](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue) |
-| Tareas pendientes | [[Consultar issues abiertas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen) |
-| Accesibilidad | [[Consultar issues de accesibilidad](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28accesibilidad%20OR%20accessibility%20OR%20a11y%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28accesibilidad%20OR%20accessibility%20OR%20a11y%29) |
-| QA y pruebas | [[Consultar issues de QA y testing](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29) |
-| Automatización | [[Consultar issues de automatización y Playwright](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29) |
-| Tareas finalizadas | [[Consultar issues cerradas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed) |
+| Todas las issues | [Consultar issues del proyecto](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue) |
+| Tareas pendientes | [Consultar issues abiertas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen) |
+| Accesibilidad | [Consultar issues de accesibilidad](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28accesibilidad%20OR%20accessibility%20OR%20a11y%29) |
+| QA y pruebas | [Consultar issues de QA y testing](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29) |
+| Automatización | [Consultar issues de automatización y Playwright](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29) |
+| Tareas finalizadas | [Consultar issues cerradas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed) |
 
 Las actividades de calidad abarcan accesibilidad, pruebas manuales, funcionales y de regresión, además de pruebas automatizadas con Playwright. Su planificación y sus resultados se documentan en las issues correspondientes.
