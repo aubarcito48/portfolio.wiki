@@ -71,5 +71,3 @@ El **Sprint 1** tendrá como objetivo construir y publicar la presentación est�
 | Documento del proyecto | Descripción, objetivos, alcance, requisitos, arquitectura, riesgos y calidad. | [docx](https://docs.google.com/document/d/1JJiX3HLckmaEYZtczPisYKnDem_woEfsuInuUsUFfzU/edit?usp=sharing) |
 | Planilla de gestión | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | [excel ](https://docs.google.com/spreadsheets/d/1BLUBoGuziU7Et-qrjPChRZHmfV4v-CFIxkZ1a11CV9s/edit?usp=sharing)|
 
-Los enlaces de descarga se incorporarán cuando los documentos estén disponibles.
-
